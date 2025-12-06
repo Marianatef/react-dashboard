@@ -8,7 +8,7 @@ export default function Navbar() {
 
   const handleLogout = () => {
     logout();
-    navigate("/login");
+    navigate("/");
   };
 
   const linkClass = ({ isActive }) =>
@@ -29,7 +29,7 @@ export default function Navbar() {
 
         {!user && (
           <>
-            <NavLink to="/login" className={linkClass}>
+            <NavLink to="/" className={linkClass}>
               Login
             </NavLink>
             <NavLink to="/register" className={linkClass}>

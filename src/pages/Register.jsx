@@ -76,7 +76,7 @@ export default function Register() {
 
         <p
           className="text-center mt-4 text-sm cursor-pointer text-blue-600"
-          onClick={() => navigate("/login")}
+          onClick={() => navigate("/")}
         >
           Already have an account? Login
         </p>

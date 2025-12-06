@@ -16,14 +16,11 @@ function AppRoutes() {
 
       <Routes>
         <Route
-          path="/login"
+          path="/"
           element={!user ? <Login /> : <Navigate to="/dashboard" />}
         />
 
-        <Route
-          path="/dashboard"
-          element={user ? <Dashboard /> : <Navigate to="/login" />}
-        />
+        <Route path="/dashboard" element={<Dashboard />} />
 
         <Route path="/register" element={<Register />} />
       </Routes>
